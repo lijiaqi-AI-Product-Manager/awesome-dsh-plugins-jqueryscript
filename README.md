@@ -1464,6 +1464,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [Superdesign DSH](https://github.com/superdesigndev/superdesign-skill) - **610 stars** | `MIT`. A DeepSeek Harness bundle that brings Superdesign's code-aware interface design workflow into an agent session.
   - Install: `dsh plugin --profile <name> add github:superdesigndev/superdesign-skill`
 
+- [AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - **580 stars** | `MIT`. Compare two to six answers, files, or live pages in a DSH Desktop or Web chat and review changes before applying them.
+  - Install: `dsh plugin --profile web add dsh-agent-compare`
+
 - [ModSearch](https://github.com/liustack/modsearch) - **565 stars** | `MIT`. A DSH web-search plugin that adds search, X search, and focused page reading through the ModSearch engine chain.
   - Install: `npx -y @deepseek-ai/dsh plugin --profile web add @liustack/modsearch@latest`
 
@@ -1490,9 +1493,6 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [AnySearch DSH](https://github.com/anysearch-team/anysearch-dsh) - **432 stars** | `MIT`. Web search for DSH with source discovery, vertical search, bounded batch queries, and cleaned page content.
   - Install: `npx -y @deepseek-ai/dsh plugin --profile web add @anysearch/anysearch-dsh`
-
-- [AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - **500 stars** | `MIT`. AgentCompare compares 2–4 answers, files or live pages in the DSH Desktop/Web main conversation, with Chinese/English UI, shared conversation context, blind or open picks and reviewed adoption. · [Screenshots and demo](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/blob/main/docs/storefront-gallery.md)
-  - Install: `dsh plugin --profile web add dsh-agent-compare@3.1.1`
 
 - [Oh Story DSH](https://github.com/zenstory-ai/oh-story-dsh) - **421 stars** | `MIT`. A DSH plugin for fiction and short-drama production with writing skills, specialist roles, workspace routing, and previews.
   - Install: `dsh plugin --profile web add @oh-story/dsh@0.1.4`
